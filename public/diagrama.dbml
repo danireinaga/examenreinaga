@@ -1,0 +1,10 @@
+Table Medico {
+    id int [pk, increment]
+    nombre varchar
+    apellido varchar
+    especialidad varchar
+    telefono varchar
+    foto varchar
+
+}
+
